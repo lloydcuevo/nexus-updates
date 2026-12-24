@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.1.1\",\"needs\":\"1.1.0\",\"notes\":[\"Mas malinaw na timeline kapag bago ang project\",\"Unang update gamit ang Update button\"],\"file\":\"nexus-1.1.1.pkg\",\"size\":7849059,\"sha256\":\"82ee84451d7f58f8e15ffa77f966ce35a270941e16109c3b669346d8184f82c4\"}",
- "signature": "+OAgMHuDW4yilt+3Pnvv88YWadhoU4l8P+xAPw9dZqS6lyLdgKpKo6Y1W6vs2Wk/m3GzP+H2uKgCKN0rMiagDA=="
+ "info": "{\"version\":\"1.1.2\",\"needs\":\"1.1.0\",\"notes\":[\"Bumubukas na ang NEXUS kahit hinaharang ng Windows ang Videos folder\"],\"file\":\"nexus-1.1.2.pkg\",\"size\":7849730,\"sha256\":\"61f020ba918aa33f055ab1dbbd8c567b7c35568533fcff93db4d5013b46f572a\"}",
+ "signature": "9i4Q+l9KbGAY48iSMaATNbdTTm1peP85Csd+X/gp06GbXx0MZ6p+B3o3mgiWW/PuAPPahBwyai/JhCN9s5VADA=="
 }
