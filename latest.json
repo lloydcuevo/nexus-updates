@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.3.1\",\"needs\":\"1.1.0\",\"notes\":[\"Choose where the Claude folder is: Menu, Edit with Claude, Change\"],\"file\":\"nexus-1.3.1.pkg\",\"size\":7879492,\"sha256\":\"2e2932d5fff6d1492fce86777c1f1473a5bd0ab04af486d8a3dbbdc4859837a8\"}",
- "signature": "ry0Wt9rZpSAYTzvU1oSnGquLtxYgm0gA9EXEZVq9Uwv9yD5A6+ln3+gMRkBU22aAzSdSXipd7vJxyYlrZ2HTDQ=="
+ "info": "{\"version\":\"1.3.2\",\"needs\":\"1.1.0\",\"notes\":[\"See how long a transition is, pull its end or type the seconds, and remove it with the x\",\"Select all words or every text at once, and Ctrl+A works again\",\"Smaller media pictures of one size that show the whole frame\",\"Drag a clip above or below the main video for B-roll\",\"Choose where the Claude folder is\",\"The app is now called NEXUS Beta\"],\"file\":\"nexus-1.3.2.pkg\",\"size\":7882093,\"sha256\":\"7753d8001e4a5e24c75974ef2a201af1c7260a17080779e82eda707ae360ed82\"}",
+ "signature": "CV0hfK0k3aHDRlDrcsJNeP/9+ZnU7a0L6UjLwnfcWl/wQEqyqCD6LczYHc5pQ4cEKhsgf53uy5PLiP5TjYVrDg=="
 }
