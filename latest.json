@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.3.2\",\"needs\":\"1.1.0\",\"notes\":[\"See how long a transition is, pull its end or type the seconds, and remove it with the x\",\"Select all words or every text at once, and Ctrl+A works again\",\"Smaller media pictures of one size that show the whole frame\",\"Drag a clip above or below the main video for B-roll\",\"Choose where the Claude folder is\",\"The app is now called NEXUS Beta\"],\"file\":\"nexus-1.3.2.pkg\",\"size\":7882093,\"sha256\":\"7753d8001e4a5e24c75974ef2a201af1c7260a17080779e82eda707ae360ed82\"}",
- "signature": "CV0hfK0k3aHDRlDrcsJNeP/9+ZnU7a0L6UjLwnfcWl/wQEqyqCD6LczYHc5pQ4cEKhsgf53uy5PLiP5TjYVrDg=="
+ "info": "{\"version\":\"1.4.0\",\"needs\":\"1.1.0\",\"notes\":[\"Keyframes: move, zoom, rotate, fade or change color over time (diamond button or K)\",\"Speed curves, with ready-made ones like Hero, Bullet and Montage\",\"Adjust tab with Auto adjust, color sliders, LUTs, your own presets and Apply to all\",\"Align buttons, uniform scale, blend modes for clips on top, and clip settings in tabs\"],\"file\":\"nexus-1.4.0.pkg\",\"size\":8113988,\"sha256\":\"03e05ba072968b835201de07d2fd6bdf020f6e9cffff28f7ca424388a7712324\"}",
+ "signature": "XU627L0cEg0kZyiJlAbI3ua2nHfgXXY6EP3VLDe1d3tY/zLgr+GsbQ8Y0UpinEc7OFNLnwc3DO/3D2D/8sxeAQ=="
 }
