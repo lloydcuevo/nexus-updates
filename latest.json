@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.1.2\",\"needs\":\"1.1.0\",\"notes\":[\"Bumubukas na ang NEXUS kahit hinaharang ng Windows ang Videos folder\"],\"file\":\"nexus-1.1.2.pkg\",\"size\":7849730,\"sha256\":\"61f020ba918aa33f055ab1dbbd8c567b7c35568533fcff93db4d5013b46f572a\"}",
- "signature": "9i4Q+l9KbGAY48iSMaATNbdTTm1peP85Csd+X/gp06GbXx0MZ6p+B3o3mgiWW/PuAPPahBwyai/JhCN9s5VADA=="
+ "info": "{\"version\":\"1.2.0\",\"needs\":\"1.1.0\",\"notes\":[\"NEXUS is now in English\",\"Switch between English and Tagalog at the top of the window\"],\"file\":\"nexus-1.2.0.pkg\",\"size\":7855631,\"sha256\":\"fa3c045168bab55c23986423b8a0380fd5aa43be30bdaf3e56943e2d5e9b0ad6\"}",
+ "signature": "Ixzxc20h0SE3LwD/cft6trSqzcJz4G6v4nz00FS9uAZvzq/JxNJ0vAdBsAfhJImUMhyIusm/j5Fu1mbho9ESCQ=="
 }
