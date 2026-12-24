@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.4.0\",\"needs\":\"1.1.0\",\"notes\":[\"Keyframes: move, zoom, rotate, fade or change color over time (diamond button or K)\",\"Speed curves, with ready-made ones like Hero, Bullet and Montage\",\"Adjust tab with Auto adjust, color sliders, LUTs, your own presets and Apply to all\",\"Align buttons, uniform scale, blend modes for clips on top, and clip settings in tabs\"],\"file\":\"nexus-1.4.0.pkg\",\"size\":8113988,\"sha256\":\"03e05ba072968b835201de07d2fd6bdf020f6e9cffff28f7ca424388a7712324\"}",
- "signature": "XU627L0cEg0kZyiJlAbI3ua2nHfgXXY6EP3VLDe1d3tY/zLgr+GsbQ8Y0UpinEc7OFNLnwc3DO/3D2D/8sxeAQ=="
+ "info": "{\"version\":\"1.5.0\",\"needs\":\"1.1.0\",\"notes\":[\"HSL: change one color at a time\",\"Curves and color wheels for finer color work\",\"Stabilize shaky video (Video tab, Repair)\",\"Remove background noise from a voice, and grain from a video\"],\"file\":\"nexus-1.5.0.pkg\",\"size\":8230882,\"sha256\":\"46951542bcf52d72fa2f539a5329f963a784f1d30388cd0c2857132cbcf9fc75\"}",
+ "signature": "RIrN4KqFAR/jePfuDvlExfvNhcZMSNGqXPyc347E28HvbQVB8M0OuKygZuhpKUpgyZ/J2axi1s1dsG4dfsgDBg=="
 }
