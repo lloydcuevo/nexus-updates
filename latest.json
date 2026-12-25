@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.9.0\",\"needs\":\"1.1.0\",\"notes\":[\"Hanggang 7 cursor na ang sabay-sabay na gumagawa sa live na edit: hiwa, graphics, title, captions, animation at effects, sound effects, at music. May sariling kulay at galaw ang bawat isa.\",\"Pwede mong panoorin ulit ang pag-edit ng kahit anong project: Menu, File, Panoorin ang pag-edit.\"],\"file\":\"nexus-1.9.0.pkg\",\"size\":8247396,\"sha256\":\"7ccbd4c8ab4b0e18156f773fb901a40531f88042661c7e0ad2b9f0f83b74614d\"}",
- "signature": "2DA/0wia4qFJ/r7BBPbnd5G3/odDiqF0ZHNlAJR6e1ornk3oUDaaxGjtPQQH3LeZ7/MIKaIZfdojDfuIg/QKCg=="
+ "info": "{\"version\":\"1.10.0\",\"needs\":\"1.1.0\",\"notes\":[\"Bagong export window: nasa kaliwa ang preview, nasa kanan ang mga setting, at nasa ibaba ang haba at laki ng file.\",\"Pwede nang pumili ng cover (JPG), at mag-export ng Audio (MP3, WAV, AAC, FLAC), GIF, at Captions (SRT o TXT).\",\"Dagdag na pagpipilian: 8K, AV1, 29.97fps at 59.94fps.\"],\"file\":\"nexus-1.10.0.pkg\",\"size\":8252248,\"sha256\":\"53c2942ba895347b3648a3dc50d9026d410ae9058a65dfe1359aa16c4bfede51\"}",
+ "signature": "CRhfYJjeurzQBc9u6O1wFlKCY7Y1T1ZPCSPskVcMDPd6+EnCdL6OT/Ki57ChHmiO4KVB9+KMTCDUTtTLz4XNBw=="
 }
