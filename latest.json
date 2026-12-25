@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.15.0\",\"needs\":\"1.1.0\",\"notes\":[\"Auto captions: laging 80 ang laki at nasa gitna\",\"Hawakan ang Shift habang gumagalaw ng text para naka-lock sa gitna\",\"May line guide na tuwing may ginagalaw sa preview\"],\"file\":\"nexus-1.15.0.pkg\",\"size\":8298270,\"sha256\":\"7ebfad043fad3b0329c867879ddd4c245df319269fcc75d7b938b4eede89be01\"}",
- "signature": "IycaWkLfpSmKpO98sEExnTWRywjh2eE4zuQwdkZzE+NY0WzTXx7sR7Op2UX10Ah72SF8FPm8ra0zoagyfHMVBw=="
+ "info": "{\"version\":\"1.16.0\",\"needs\":\"1.1.0\",\"notes\":[\"May home page na: Gumawa ng project, at lahat ng project mo na may larawan, pangalan, laki at haba\",\"Hanapin ang project, palitan ang view, at i-right click para mag-rename, mag-duplicate o mag-delete\",\"Basurahan: maibabalik ang binurang project sa loob ng 30 araw\",\"Library para sa logo, music, SFX at mga video na lagi mong ginagamit, at listahan ng mga tapos na video\",\"Templates at Brand sa home page\"],\"file\":\"nexus-1.16.0.pkg\",\"size\":8309043,\"sha256\":\"dc572ea4caa4fbed125eb8e6cacf757472d29e71dd4a0eb6eda2417f7f051603\"}",
+ "signature": "thE6pce4xIOR+6I/nldpJMD0IBjccGrpJQBiH/z+ln57z22NnqW+rtsF/hSFqmLOc6Ga9cv31a6P2xjlqXexCw=="
 }
