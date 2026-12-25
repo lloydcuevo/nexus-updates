@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.6.0\",\"needs\":\"1.1.0\",\"notes\":[\"Drag over empty space on the timeline to select many clips at once, and drag them together\",\"Every file in Media has a + button. Right-click a file to open its location, rename or delete it\",\"Auto adjust now gives deeper contrast and richer color, without turning skin red\",\"Watch Claude edit: arrows move over the timeline and place every cut, text and sound\"],\"file\":\"nexus-1.6.0.pkg\",\"size\":8236188,\"sha256\":\"4ed92c67232f41762d45c3ea1d99c47b49e1f90033c735c82d196325751744fa\"}",
- "signature": "J9TkJBJGzykkTp9jeWYnFdoYEM7ylEeAtnsuN19ldb4ynbnlKa4P9U2IlX+su8oKb4bgCAN0ioXL6QpE2NjTBw=="
+ "info": "{\"version\":\"1.6.1\",\"needs\":\"1.1.0\",\"notes\":[\"Watch Claude edit live: arrows place every cut, text and sound while Claude works, and you can take over any time\"],\"file\":\"nexus-1.6.1.pkg\",\"size\":8239083,\"sha256\":\"ca1090e355303f967fd2baa308862ce2bf6762217e0481084fbea6ab1b91ecbe\"}",
+ "signature": "7GluGZh0BZFswMj8Ke8ysR1xv7Jkhugzg062OKbW16defq6bhqO31HCvliNEsVewRc+lFedRiNB5xjm61b4kCQ=="
 }
