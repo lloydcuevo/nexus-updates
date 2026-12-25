@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.14.0\",\"needs\":\"1.1.0\",\"notes\":[\"Bagong tab na Templates: 14 na gumagalaw na graphics (title, presyo, VS, steps, countdown at iba pa) na puwedeng palitan ang text, kulay at larawan\",\"Brand settings: isang beses ilagay ang logo, pangalan, kulay at font mo, susunod lahat ng template\",\"I-save ang sarili mong gawa bilang template\"],\"file\":\"nexus-1.14.0.pkg\",\"size\":8297196,\"sha256\":\"cd8c4e02277d663745b5196ddcee14cdf1bb5de666f97525d8c64f23eee5a464\"}",
- "signature": "ZwMKBzOwwzAIefyStfkzYh2iUNnYgTcVYNff7+gmecgWNV3bOI+5Hqi3gQp+s1bRHzYwdo9028AIgEsGNSLxDg=="
+ "info": "{\"version\":\"1.15.0\",\"needs\":\"1.1.0\",\"notes\":[\"Auto captions: laging 80 ang laki at nasa gitna\",\"Hawakan ang Shift habang gumagalaw ng text para naka-lock sa gitna\",\"May line guide na tuwing may ginagalaw sa preview\"],\"file\":\"nexus-1.15.0.pkg\",\"size\":8298270,\"sha256\":\"7ebfad043fad3b0329c867879ddd4c245df319269fcc75d7b938b4eede89be01\"}",
+ "signature": "IycaWkLfpSmKpO98sEExnTWRywjh2eE4zuQwdkZzE+NY0WzTXx7sR7Op2UX10Ah72SF8FPm8ra0zoagyfHMVBw=="
 }
