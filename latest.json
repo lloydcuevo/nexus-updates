@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.6.2\",\"needs\":\"1.1.0\",\"notes\":[\"Watch Claude edit live: arrows place every cut, text and sound while Claude works, and you can take over any time\"],\"file\":\"nexus-1.6.2.pkg\",\"size\":8239092,\"sha256\":\"c70ae8f2cc63d469271f71a794c47b8f0eb4005ba9c4f3c9af4238d3e2949ecb\"}",
- "signature": "Q7Y5oYV0hpBh0Ti/WYLP327gBM5z/hwxVeioSSYi40DaSvq7Kyxt8rhyPlWfrIPfSnmSJ4h4KULT042RDyl9Aw=="
+ "info": "{\"version\":\"1.7.0\",\"needs\":\"1.1.0\",\"notes\":[\"Preview sound no longer breaks up after playing for a while with noise removal on\",\"Audio: click a sound to listen, press + to add it. It stops when you click anything else\",\"Watch Claude revise an edit live: arrows show only what changes\"],\"file\":\"nexus-1.7.0.pkg\",\"size\":8240115,\"sha256\":\"40b99915cc046964a2804a52ae986e028be56f5a59ff25fd4b4db50a12994a57\"}",
+ "signature": "uQOWpI8Nu5cGeOWm0Ay2z8E89BbSX0H3FnfubcaU4IwhVa29+GCfALBjvg8QZkzZqQA6ytKg/4vcpbjSWa4LCg=="
 }
