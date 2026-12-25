@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.19.0\",\"needs\":\"1.1.0\",\"notes\":[\"Ilang version ng iisang ad: sabihin sa Claude tab na gumawa ng 3 version na iba-iba ang hook. Hiwalay na project ang bawat isa.\"],\"file\":\"nexus-1.19.0.pkg\",\"size\":8328020,\"sha256\":\"7c1029f89584ab9e86793ea1703f34395699d2813a2e981744c9d93af27f9fb7\"}",
- "signature": "kFu0pZ5AI4bJgtK211xpZMjscO71ZVbhq0JbzzUTggkNyupg9YwHImSWHO+9o8wQ8f5eNEqIizruV0hOWCaEBw=="
+ "info": "{\"version\":\"1.20.0\",\"needs\":\"1.1.0\",\"notes\":[\"Isang project na lang bawat video: doon na mismo papasok ang edit ni Claude.\",\"Versions: itinatabi ang dating ayos bago bawat edit, at pwede kang bumalik sa isang click. Nasa tabi ng project name.\"],\"file\":\"nexus-1.20.0.pkg\",\"size\":8330415,\"sha256\":\"ba14a257c8d72d7ec76dddda530a12a11eadc8f83706e09553f844633a647746\"}",
+ "signature": "FPazkoMi9c5FWSPcrZSAnYxw3zLiXX1+5aWYBhM+Zkrgz2qsvgSGfBipQGS0ZfLHAXUQwZt4OTIsnlaXpZypCA=="
 }
