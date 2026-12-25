@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.8.0\",\"needs\":\"1.1.0\",\"notes\":[\"Notes: ihinto ang video sa parteng may babaguhin, pindutin ang Note (o M), at i-type ang gusto mo. Pagkatapos, sabihin kay Claude sa chat: basahin mo ang notes.\",\"May sagot si Claude sa bawat note kapag naayos na, at natatandaan niya ang mga natutunan para sa susunod na edit.\"],\"file\":\"nexus-1.8.0.pkg\",\"size\":8245617,\"sha256\":\"fddc1b2eadcb355e865fd22b66e1dad9af0e45f1ec9ca6d4043187d6e542bd52\"}",
- "signature": "n8zcLgrDg6F0M7gsQ+lqcI+DwqWf8pn7sdx5y3+qarm6bbnxGaS4FEfF1Bp0DWuXtGgGUer0VH6BJlNZjzt5Bw=="
+ "info": "{\"version\":\"1.9.0\",\"needs\":\"1.1.0\",\"notes\":[\"Hanggang 7 cursor na ang sabay-sabay na gumagawa sa live na edit: hiwa, graphics, title, captions, animation at effects, sound effects, at music. May sariling kulay at galaw ang bawat isa.\",\"Pwede mong panoorin ulit ang pag-edit ng kahit anong project: Menu, File, Panoorin ang pag-edit.\"],\"file\":\"nexus-1.9.0.pkg\",\"size\":8247396,\"sha256\":\"7ccbd4c8ab4b0e18156f773fb901a40531f88042661c7e0ad2b9f0f83b74614d\"}",
+ "signature": "2DA/0wia4qFJ/r7BBPbnd5G3/odDiqF0ZHNlAJR6e1ornk3oUDaaxGjtPQQH3LeZ7/MIKaIZfdojDfuIg/QKCg=="
 }
