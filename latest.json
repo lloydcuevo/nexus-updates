@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.20.0\",\"needs\":\"1.1.0\",\"notes\":[\"Isang project na lang bawat video: doon na mismo papasok ang edit ni Claude.\",\"Versions: itinatabi ang dating ayos bago bawat edit, at pwede kang bumalik sa isang click. Nasa tabi ng project name.\"],\"file\":\"nexus-1.20.0.pkg\",\"size\":8330415,\"sha256\":\"ba14a257c8d72d7ec76dddda530a12a11eadc8f83706e09553f844633a647746\"}",
- "signature": "FPazkoMi9c5FWSPcrZSAnYxw3zLiXX1+5aWYBhM+Zkrgz2qsvgSGfBipQGS0ZfLHAXUQwZt4OTIsnlaXpZypCA=="
+ "info": "{\"version\":\"1.21.0\",\"needs\":\"1.1.0\",\"notes\":[\"Isang project na lang bawat video: doon na mismo papasok ang edit ni Claude.\",\"Versions: itinatabi ang dating ayos bago bawat edit, at pwede kang bumalik sa isang click. Nasa tabi ng project name.\",\"Naririnig na ni Claude ang buong tunog ng video mo, para mas tama ang mga cut.\"],\"file\":\"nexus-1.21.0.pkg\",\"size\":8330514,\"sha256\":\"af01f2ea19c8d25cec9839db33f8125612b720814b08cae9de6dedd04e2d5879\"}",
+ "signature": "2tHTXITph9HmHhpEMoi25JQLEpsbuKtsLCzmH2oRrzt/84WQWXvFbmt3M6FCwV+3QDL3HJMvRbQplXZ1k5LtBQ=="
 }
