@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.18.0\",\"needs\":\"1.1.0\",\"notes\":[\"Claude tab: i-type ang gusto mong edit at gagawin ito ni Claude nang live sa timeline mo.\",\"Bagong version ang ginagawa ni Claude bawat utos, at may Ibalik ang dati.\",\"Hindi na inuulit ang pakikinig sa video na napakinggan na.\"],\"file\":\"nexus-1.18.0.pkg\",\"size\":8327072,\"sha256\":\"f11cb2b1dae0d0bbeb5896abe98cdc192023dd4f2cd858a2f90b95f76d45b5c3\"}",
- "signature": "EthslmODB1mPZIbX6Wa28X1Fzx9pnx1XsMqHDSGo57t1lX26Haei6skylqLDo8L9Wcb5cPKCs3FRSOp3FooTCQ=="
+ "info": "{\"version\":\"1.19.0\",\"needs\":\"1.1.0\",\"notes\":[\"Ilang version ng iisang ad: sabihin sa Claude tab na gumawa ng 3 version na iba-iba ang hook. Hiwalay na project ang bawat isa.\"],\"file\":\"nexus-1.19.0.pkg\",\"size\":8328020,\"sha256\":\"7c1029f89584ab9e86793ea1703f34395699d2813a2e981744c9d93af27f9fb7\"}",
+ "signature": "kFu0pZ5AI4bJgtK211xpZMjscO71ZVbhq0JbzzUTggkNyupg9YwHImSWHO+9o8wQ8f5eNEqIizruV0hOWCaEBw=="
 }
