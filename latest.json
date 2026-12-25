@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.5.0\",\"needs\":\"1.1.0\",\"notes\":[\"HSL: change one color at a time\",\"Curves and color wheels for finer color work\",\"Stabilize shaky video (Video tab, Repair)\",\"Remove background noise from a voice, and grain from a video\"],\"file\":\"nexus-1.5.0.pkg\",\"size\":8230882,\"sha256\":\"46951542bcf52d72fa2f539a5329f963a784f1d30388cd0c2857132cbcf9fc75\"}",
- "signature": "RIrN4KqFAR/jePfuDvlExfvNhcZMSNGqXPyc347E28HvbQVB8M0OuKygZuhpKUpgyZ/J2axi1s1dsG4dfsgDBg=="
+ "info": "{\"version\":\"1.6.0\",\"needs\":\"1.1.0\",\"notes\":[\"Drag over empty space on the timeline to select many clips at once, and drag them together\",\"Every file in Media has a + button. Right-click a file to open its location, rename or delete it\",\"Auto adjust now gives deeper contrast and richer color, without turning skin red\",\"Watch Claude edit: arrows move over the timeline and place every cut, text and sound\"],\"file\":\"nexus-1.6.0.pkg\",\"size\":8236188,\"sha256\":\"4ed92c67232f41762d45c3ea1d99c47b49e1f90033c735c82d196325751744fa\"}",
+ "signature": "J9TkJBJGzykkTp9jeWYnFdoYEM7ylEeAtnsuN19ldb4ynbnlKa4P9U2IlX+su8oKb4bgCAN0ioXL6QpE2NjTBw=="
 }
