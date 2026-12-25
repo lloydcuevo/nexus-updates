@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.12.0\",\"needs\":\"1.1.0\",\"notes\":[\"Dumidikit na ang playhead sa mga dugtungan ng clip (hawakan ang Ctrl para malaya)\",\"Mga shortcut at function na katulad sa CapCut; i-click ang icon ng keyboard sa taas para makita lahat\",\"May button na at Escape para alisin ang I at O\",\"Sumusunod ang timeline pakaliwa o pakanan habang dina-drag ang playhead\"],\"file\":\"nexus-1.12.0.pkg\",\"size\":8274173,\"sha256\":\"b63d841104e76f541895f96a8db04d5a480cf408f7c9c32f3468c9fa5de1bc56\"}",
- "signature": "JHaY2wL8M/H6PZG5fwmfJ60NhWGZltzxJbl1P8PlyBsj3xdWxavAJ0UkLOFT+uGebxVUIkisctVv6pzY1fDVAg=="
+ "info": "{\"version\":\"1.13.0\",\"needs\":\"1.1.0\",\"notes\":[\"Bagong tab na Animations: ang mga favorite mo sa CapCut, sariling gawa natin. I-drag lang sa clip\",\"Hatakin ang dulo ng dilaw na linya sa clip para humaba o umikli ang animation\"],\"file\":\"nexus-1.13.0.pkg\",\"size\":8279515,\"sha256\":\"33ecad52792ac24b5d207e9db50c9f8417bc61e8b3b37a6c3c70341aae0e083d\"}",
+ "signature": "QYca8btJjBW4n2ETV2wSG5Ngk7QCvGCBVEZvkPpq/nsxTodCAQpcC7Fo/lpsDv/yDy9h3QjZyktusvNzv25DBA=="
 }
