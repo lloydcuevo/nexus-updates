@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.16.0\",\"needs\":\"1.1.0\",\"notes\":[\"May home page na: Gumawa ng project, at lahat ng project mo na may larawan, pangalan, laki at haba\",\"Hanapin ang project, palitan ang view, at i-right click para mag-rename, mag-duplicate o mag-delete\",\"Basurahan: maibabalik ang binurang project sa loob ng 30 araw\",\"Library para sa logo, music, SFX at mga video na lagi mong ginagamit, at listahan ng mga tapos na video\",\"Templates at Brand sa home page\"],\"file\":\"nexus-1.16.0.pkg\",\"size\":8309043,\"sha256\":\"dc572ea4caa4fbed125eb8e6cacf757472d29e71dd4a0eb6eda2417f7f051603\"}",
- "signature": "thE6pce4xIOR+6I/nldpJMD0IBjccGrpJQBiH/z+ln57z22NnqW+rtsF/hSFqmLOc6Ga9cv31a6P2xjlqXexCw=="
+ "info": "{\"version\":\"1.17.0\",\"needs\":\"1.1.0\",\"notes\":[\"X button: kapag may bukas na project, sine-save ito at babalik sa home page. X sa home page ang magsasara ng NEXUS.\",\"Long video to shorts: pakikinggan ng NEXUS ang mahabang video, hahanapin ang magagandang bahagi, at gagawing vertical na project na may caption ang bawat isa.\",\"Pwede ring si Claude ang pumili ng mga bahagi.\"],\"file\":\"nexus-1.17.0.pkg\",\"size\":8316743,\"sha256\":\"ba0cb570cdf22a54b8966373d8d95e8429ad6cc7a568e866be2f55f0d6964e31\"}",
+ "signature": "oM8XBfRgra1aRWfdqxJgt1xgmkdK6p+A+eQ5rwF4JBtbkeQHtcHRPQWpiFC9+rDhlORTyq08hfqXOB9Ps0P4Cw=="
 }
