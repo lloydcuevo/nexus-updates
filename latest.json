@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.7.1\",\"needs\":\"1.1.0\",\"notes\":[\"Mas smooth ang playback at pag-drag ng playhead, kahit malaki ang video. Sa unang bukas ng project, gumagawa muna ang NEXUS ng magaan na kopya para sa preview. Orihinal pa rin ang gamit sa export.\",\"Media: naka-grupo na ang Videos, Assets, Music, Sound effects at Boses. Pindutin ang pangalan ng grupo para itago o ilabas.\",\"Mas maliit na ang +, at mapapakinggan mo muna ang mga tunog sa Media bago idagdag.\"],\"file\":\"nexus-1.7.1.pkg\",\"size\":8242039,\"sha256\":\"8eab0f1f9dbefa2bd34a0cbeed965b4a0ce1a6ab5b4706bda5f64fa02235bd4f\"}",
- "signature": "NGhNOsFryW8rvUWIJpYskMX6LRt1JpRH+U2/W2JIBRWxMPrSRSjQjjML2G/G90pKDWdS6g6Ky+mm23ecuN27Dw=="
+ "info": "{\"version\":\"1.8.0\",\"needs\":\"1.1.0\",\"notes\":[\"Notes: ihinto ang video sa parteng may babaguhin, pindutin ang Note (o M), at i-type ang gusto mo. Pagkatapos, sabihin kay Claude sa chat: basahin mo ang notes.\",\"May sagot si Claude sa bawat note kapag naayos na, at natatandaan niya ang mga natutunan para sa susunod na edit.\"],\"file\":\"nexus-1.8.0.pkg\",\"size\":8245617,\"sha256\":\"fddc1b2eadcb355e865fd22b66e1dad9af0e45f1ec9ca6d4043187d6e542bd52\"}",
+ "signature": "n8zcLgrDg6F0M7gsQ+lqcI+DwqWf8pn7sdx5y3+qarm6bbnxGaS4FEfF1Bp0DWuXtGgGUer0VH6BJlNZjzt5Bw=="
 }
