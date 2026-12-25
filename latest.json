@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.17.0\",\"needs\":\"1.1.0\",\"notes\":[\"X button: kapag may bukas na project, sine-save ito at babalik sa home page. X sa home page ang magsasara ng NEXUS.\",\"Long video to shorts: pakikinggan ng NEXUS ang mahabang video, hahanapin ang magagandang bahagi, at gagawing vertical na project na may caption ang bawat isa.\",\"Pwede ring si Claude ang pumili ng mga bahagi.\"],\"file\":\"nexus-1.17.0.pkg\",\"size\":8316743,\"sha256\":\"ba0cb570cdf22a54b8966373d8d95e8429ad6cc7a568e866be2f55f0d6964e31\"}",
- "signature": "oM8XBfRgra1aRWfdqxJgt1xgmkdK6p+A+eQ5rwF4JBtbkeQHtcHRPQWpiFC9+rDhlORTyq08hfqXOB9Ps0P4Cw=="
+ "info": "{\"version\":\"1.18.0\",\"needs\":\"1.1.0\",\"notes\":[\"Claude tab: i-type ang gusto mong edit at gagawin ito ni Claude nang live sa timeline mo.\",\"Bagong version ang ginagawa ni Claude bawat utos, at may Ibalik ang dati.\",\"Hindi na inuulit ang pakikinig sa video na napakinggan na.\"],\"file\":\"nexus-1.18.0.pkg\",\"size\":8327072,\"sha256\":\"f11cb2b1dae0d0bbeb5896abe98cdc192023dd4f2cd858a2f90b95f76d45b5c3\"}",
+ "signature": "EthslmODB1mPZIbX6Wa28X1Fzx9pnx1XsMqHDSGo57t1lX26Haei6skylqLDo8L9Wcb5cPKCs3FRSOp3FooTCQ=="
 }
