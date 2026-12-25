@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.7.0\",\"needs\":\"1.1.0\",\"notes\":[\"Preview sound no longer breaks up after playing for a while with noise removal on\",\"Audio: click a sound to listen, press + to add it. It stops when you click anything else\",\"Watch Claude revise an edit live: arrows show only what changes\"],\"file\":\"nexus-1.7.0.pkg\",\"size\":8240115,\"sha256\":\"40b99915cc046964a2804a52ae986e028be56f5a59ff25fd4b4db50a12994a57\"}",
- "signature": "uQOWpI8Nu5cGeOWm0Ay2z8E89BbSX0H3FnfubcaU4IwhVa29+GCfALBjvg8QZkzZqQA6ytKg/4vcpbjSWa4LCg=="
+ "info": "{\"version\":\"1.7.1\",\"needs\":\"1.1.0\",\"notes\":[\"Mas smooth ang playback at pag-drag ng playhead, kahit malaki ang video. Sa unang bukas ng project, gumagawa muna ang NEXUS ng magaan na kopya para sa preview. Orihinal pa rin ang gamit sa export.\",\"Media: naka-grupo na ang Videos, Assets, Music, Sound effects at Boses. Pindutin ang pangalan ng grupo para itago o ilabas.\",\"Mas maliit na ang +, at mapapakinggan mo muna ang mga tunog sa Media bago idagdag.\"],\"file\":\"nexus-1.7.1.pkg\",\"size\":8242039,\"sha256\":\"8eab0f1f9dbefa2bd34a0cbeed965b4a0ce1a6ab5b4706bda5f64fa02235bd4f\"}",
+ "signature": "NGhNOsFryW8rvUWIJpYskMX6LRt1JpRH+U2/W2JIBRWxMPrSRSjQjjML2G/G90pKDWdS6g6Ky+mm23ecuN27Dw=="
 }
