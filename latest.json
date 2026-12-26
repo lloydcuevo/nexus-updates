@@ -1,4 +1,4 @@
 {
- "info": "{\"version\":\"1.23.0\",\"needs\":\"1.1.0\",\"notes\":[\"Mas malinis na Auto Cut: tinatanggal na ang false start, utal at mga linyang inulit\",\"Auto Edit: buong edit ni Claude, base sa rules at sa mga nauna nating edit\",\"Mag-import ng buong folder sa Media, mag-search, at makita kung alin ang nagamit na\",\"Click sa Media ay preview lang. Pindutin ang + o i-drag para ilagay sa timeline\",\"Mga caption na kusang lumilinaw sa maliwanag na likod\",\"Mag-export ng maraming video nang sunod-sunod\"],\"file\":\"nexus-1.23.0.pkg\",\"size\":8436827,\"sha256\":\"d08cbd774ee1f038c2aa0609a23ebfdb54cb25bc2d983eb890815dd65dd04405\"}",
- "signature": "4vgJYWNU62nRQbA/xP2m3ESyzbnEzldt9d/2Nu3bnXlC4Mt77EVr9/ecCpy5wv/+gaubxSjQW/qCKRaAtkisAw=="
+ "info": "{\"version\":\"1.24.0\",\"needs\":\"1.1.0\",\"notes\":[\"Bagong logo ng NEXUS sa buong app at sa shortcut\",\"Sign in button para kay Claude sa loob ng NEXUS, hindi na kailangan ng PowerShell\"],\"file\":\"nexus-1.24.0.pkg\",\"size\":8473244,\"sha256\":\"c9139140b3f54746e20b8a0f9680fe829cb209d4b595d98d7215ba83a3e09ca0\"}",
+ "signature": "Sl6PtRuHnFalns/55d1fhNuEPKqydZZClW609120nz9HbxPYNgdTg5QvzbB4dDpCE/spjOJLEaQDVExafMPMAQ=="
 }
